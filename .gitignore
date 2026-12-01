@@ -1,0 +1,35 @@
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# ADK internal runtime state
+.adk/
+
+# SQLite database files (auto-generated on startup)
+*.db
+*.sqlite
+*.sqlite3
+
+# Node / React frontend build artifacts
+node_modules/
+multi_agent_demo/frontend/node_modules/
+multi_agent_demo/frontend/dist/
+*.tsbuildinfo
+npm-debug.log*
+
+# OS / IDE files
+.DS_Store
+.vscode/
+.idea/

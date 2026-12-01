@@ -1,0 +1,25 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# Local SQLite databases (auto-created on initialization)
+data/*.db
+
+# ADK internal files
+.adk/
+
+# React frontend dependencies & build output
+frontend/node_modules/
+frontend/dist/
