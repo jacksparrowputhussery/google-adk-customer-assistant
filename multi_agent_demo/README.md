@@ -15,7 +15,7 @@ This project uses Google ADK's native hierarchical agent delegation pattern. A c
                                           |
                                           v
                               +-----------------------+
-                              |  React Support Studio |
+                              |   React Chat Frontend |
                               |   (or ADK /docs API)  |
                               +-----------+-----------+
                                           |
@@ -163,7 +163,7 @@ adk web --host 0.0.0.0 --port 8080 .
 
 ## 7. Five Verification Test Scenarios
 
-Try these exact queries in the React UI (or click them directly from the **Demo Scenarios** sidebar):
+Try these exact queries in the React UI (or click them directly from the **Try Asking** sidebar):
 
 1. **FAQ Agent Delegation:** `"What is your return policy and what are your working hours?"`
 2. **Order Agent Delegation:** `"Can you track my order 101?"`

@@ -20,9 +20,9 @@ google-adk-project/
     ├── frontend/                   # React + Vite + TypeScript + Tailwind UI
     │   ├── src/
     │   │   ├── api/adkClient.ts    # ADK SSE streaming & session API client
-    │   │   ├── components/         # AgentSidebar, ChatPanel, InspectorPanel, SettingsModal
+    │   │   ├── components/         # Sidebar, ChatPanel
     │   │   ├── types/adk.ts
-    │   │   └── utils/agents.ts
+    │   │   └── utils/chat.ts
     │   ├── package.json
     │   └── vite.config.ts          # Dev proxy to local server.py or Cloud Run
     ├── server.py                   # FastAPI entrypoint (ADK API + DB Inspector + SPA)
@@ -39,11 +39,9 @@ google-adk-project/
 
 ```text
 +-------------------------------------------------------------------+
-|                     React Frontend (ADK Support Studio)           |
-|  - Real-time SSE Chat & Markdown Replies                          |
-|  - Multi-Agent Hierarchy & Tool/Transfer Execution Trace          |
-|  - Live ADK Session State Inspector (Session / User / App / Temp) |
-|  - Live Database Inspector (Customers, Orders, Support Tickets)   |
+|                      React Frontend (Chat UI)                     |
+|  - Clean conversational UI with Markdown replies                  |
+|  - Conversation history & quick example prompts                   |
 +---------------------------------+---------------------------------+
                                   | HTTP / SSE (/run_sse, /apps, /api)
                                   v
